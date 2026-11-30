@@ -1,0 +1,13 @@
+{
+  "name": "bot-snipe-5cex-terminal",
+  "version": "1.2.0",
+  "main": "robot.js",
+  "scripts": {
+    "start": "node robot.js"
+  },
+  "dependencies": {
+    "ccxt": "^4.4.0",
+    "dotenv": "^16.4.5",
+    "ws": "^8.18.0"
+  }
+}
